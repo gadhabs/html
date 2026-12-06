@@ -1,0 +1,75 @@
+<html>
+<head>
+    <title>String and Math Functions</title>
+
+    <style>
+        body 
+        {
+         font-family: Arial;background-color: lightblue;margin: 0;padding: 20px;
+        }
+
+        .container 
+        {
+         width: 500px;margin: 30px auto;background-color: white;padding: 20px;border-radius: 10px;box-shadow: 0 0 10px gray;
+        }
+
+        h2 
+        {
+         text-align: center;color: blue;
+        }
+
+        h3 
+        {
+         color: white;background-color: green;padding: 10px;border-radius: 5px;
+        }
+
+        #str, #math 
+        {
+         background-color: lightyellow;padding: 15px;line-height: 2;border-left: 5px solid orange;border-radius: 5px;
+        }
+
+        #math 
+        {
+         background-color: #e6f2ff;border-left: 5px solid blue;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>JavaScript String and Math Functions</h2>
+        <h3>String Functions</h3>
+        <p id="str"></p>
+        <h3>Math Functions</h3>
+        <p id="math"></p>
+
+    </div>
+
+    <script>
+
+        let name = "Hello JavaScript";
+        let result =
+            "Original: " + name + "<br>" +
+            "Length: " + name.length + "<br>" +
+            "Uppercase: " + name.toUpperCase() + "<br>" +
+            "Lowercase: " + name.toLowerCase() + "<br>" +
+            "Character: " + name.charAt(0) + "<br>" +
+            "Replace: " + name.replace("Hello", "Welcome");
+
+        document.getElementById("str").innerHTML = result;
+
+        let m =
+            "Square Root: " + Math.sqrt(25) + "<br>" +
+            "Power: " + Math.pow(2, 3) + "<br>" +
+            "Round: " + Math.round(4.6) + "<br>" +
+            "Maximum: " + Math.max(10, 20, 30) + "<br>" +
+            "Minimum: " + Math.min(10, 20, 30);
+
+        document.getElementById("math").innerHTML = m;
+
+    </script>
+
+</body>
+</html>
